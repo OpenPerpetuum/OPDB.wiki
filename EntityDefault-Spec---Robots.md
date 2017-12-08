@@ -1,4 +1,53 @@
-Example Artemis [def_artemis_bot]
+## Extracted fields to map to bot properties
+Head:
+options: 
+#slotFlags=48,8,8,8
+#height=f0.15
+#max_locked_targets=f3
+#max_targeting_range=f35.0
+#sensor_strength=f100
+#cpu=f250	  
+volume: 2	  
+mass: 1100	
+
+Chassis:
+options: #slotFlags=46d1,4d1,6d1,4d3,d2
+#height=f0.5
+#armor_hp=f2550.00
+#core_recharge_time=f481.00
+#powergrid=f1450.00
+#signature_radius=f8.00
+#tracking=f30.00
+#core=f3000.00
+#decay=n300	
+volume: 11	  
+mass: 19500	
+
+Legs:
+options:
+#slotFlags=420,20,20,20
+#height=f1.00
+#powerdown_time=f5.00
+#powerup_delay=f1.50
+#speed=f1.30
+#default_mass=f24000.00
+#slope=f6.00		  
+volume:6	  
+mass:3200  
+
+
+
+
+
+
+
+
+
+
+
+
+
+##Example Artemis w/ fields [def_artemis_bot]
 ------------
 definition : 206  
 definitionname :  def_artemis_bot  
