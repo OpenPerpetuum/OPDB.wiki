@@ -8,6 +8,6 @@ dbo.entities
 [dynprop]=#armor=t0000803F#currentcore=t0000803F#tint=cff.ff.ff.ff  
 ```
 #decay = Paint "damage"(1byte=0xff full paint 0x00=stripped)  
-#armor = TODO hp? combat wear?  
+#armor = TODO seems to be repair state - possibly armor hp dmg on field
 #currentcore = TODO current accum? ???  
 #tint = color value RGBA (Alpha works more like value, does not go transparent)  
