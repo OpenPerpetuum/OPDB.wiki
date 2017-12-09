@@ -1,10 +1,10 @@
-dbo.NPCFlock - groups, spawn location, orange/red-agression
-dbo.NPCPresence - static and roaming? missions?
-dbo.NPCLoot
+dbo.NPCFlock - groups, spawn location, orange/red-agression  
+dbo.NPCPresence - static and roaming? missions?  
+dbo.NPCLoot  
+ 
 
 
-
-dbo.NPCFlock
+dbo.NPCFlock  
 [id] -  
 [name] -  
 [presenceid] -  
