@@ -16,7 +16,7 @@ This table contains a log of all Extension Point expenditure that has ever happe
 
 # Notes
 
-# extensionid & extensionlevel
+## extensionid & extensionlevel
 
 The combination of these two skills should NEVER repeat twice for any particular player, since it's impossible to (for example) buy Thelodica Light Bots Level 5 twice. You can only buy a level once since it gets upgraded.
 
