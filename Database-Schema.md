@@ -1,6 +1,6 @@
 # Introduction
 
-The Perpetuum database is stored into an MSSQL database found in the `<Data Root>\database.mdf` folder.
+The Perpetuum database is stored into an MSSQL database found in `<Data Root>\data\database.mdf`.
 
 # Tables
 
