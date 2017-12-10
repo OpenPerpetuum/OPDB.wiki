@@ -4,11 +4,11 @@ This table contains all the constants that define the various settings for the s
 
 # Table Structure
 
-|ID|Name|Description|Properties|Links|
-|--|----|-----------|----------|-----|
-|1|varkey|The name of the setting.|PRIMARY||
-|2|varvalue|The value of the setting.|||
-|3|notes|Internal notes for the current setting.|||
+|ID|Value|Name|Description|Properties|Links|
+|--|----|----|-----------|----------|-----|
+|1|String|varkey|The name of the setting.|PRIMARY||
+|2|String|varvalue|The value of the setting.|||
+|3|String|notes|Internal notes for the current setting.|||
 
 # Notes
 
@@ -23,3 +23,12 @@ This table contains all the constants that define the various settings for the s
 |pendingTimeOut|The number of seconds at which an action times out and is cancelled if there is no response/hang in a particular step of it.|n120000|120,000 seconds; or 1 day, 9 hours and 20 minutes.|
 |perfMonSleep|The interval that the performance monitor check interval in seconds|i1|1 second|
 |waterLevel|Hmmm... I wonder what is this?|n55|55 units|
+
+## varvalue
+
+The value is stored as a string, but it casted into a particular number type depending on the first letter.
+
+|Letter|Type|
+|------|----|
+|i|Integer|
+|n|Number/Long|
