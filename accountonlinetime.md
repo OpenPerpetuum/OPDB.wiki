@@ -11,7 +11,7 @@
 |3|DateTime|loggedout|When did the user last logged out?||???|
 |4|String|ip|The IP address the user last logged in from.||???|
 |5|Boolean|safelogout|Did the user perform a safe log out?||???|
-|6|String|hwhash||???|???|
+|6|String|hwhash|???||???|
 |7|Boolean|istrial|Is the account a trial account? ???||???|
 
 # Notes
