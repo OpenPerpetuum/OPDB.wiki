@@ -1,0 +1,19 @@
+# Description
+
+???
+
+# Table Structure
+
+|ID|Type|Name|Description|Properties|Links|
+|--|----|----|-----------|----------|-----|
+|1|Number|accountid|The account that the extension was bought for. ???|???|???|
+|2|DateTime|eventtime|The datestamp at which the purchase occurred. ???|???|???|
+|3|Number|points|???|???|???|
+|4|Number|packageType|???|???|???|
+
+
+# Notes
+
+## packageType
+
+This is most likely an enumerator. ???
