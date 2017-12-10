@@ -16,7 +16,7 @@ This table contains all the constants that define the various settings for the s
 
 |Value|Description|Default Value|English Value|
 |-----|-----------|-------------|-------------|
-|banReleaseSeconds|i21|21 seconds|
+|banReleaseSeconds|The default duration of an IP ban in seconds.|i21|21 seconds|
 |listener_a_maxUsers|The maximum number of connections permitted on the primary listener.|n2400|2,400 users|
 |listener_b_maxUsers|The maximum number of connections permitted on the secondary listener.|n400|400 users|
 |maxCharacters|The maximum number of characters per player|i3|3 characters|
