@@ -1,4 +1,5 @@
 # Pages
 
-* Setting up a server
-* Setting up the development environment
+* Server Configuration
+* Game Configuration
+* Technical Concepts
