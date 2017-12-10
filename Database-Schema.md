@@ -276,3 +276,5 @@ There are 268 tables in the Database.
 |266|[packages](https://github.com/OpenPerpetuum/OPDB-docs/wiki/packages)|???|
 |267|[productiondecalibration](https://github.com/OpenPerpetuum/OPDB-docs/wiki/productiondecalibration)|???|
 |268|[charactersparkteleports](https://github.com/OpenPerpetuum/OPDB-docs/wiki/charactersparkteleports)|???|
+
+[Here's a template for the database table info pages.](https://github.com/OpenPerpetuum/OPDB-docs/wiki/template_dbtable)
