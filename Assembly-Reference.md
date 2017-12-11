@@ -7,7 +7,7 @@
 ## Server Assemblies
 
 * [Autofac](https://autofac.org/apidoc/html/62C594FF.htm) [(Manual)](http://autofac.readthedocs.io/en/latest/) [(GitHub)](https://github.com/autofac/Autofac)
-* Microsoft.Extensions.CommandLineUtils [(GitHub)](https://github.com/autofac/Autofac)
+* [Microsoft.Extensions.CommandLineUtils](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.commandlineutils)
 * [Newtonsoft.Json](http://www.newtonsoft.com/json/help) [(GitHub)](https://github.com/JamesNK/Newtonsoft.Json)
 * [Open.Nat](https://github.com/lontivero/Open.Nat/wiki) [(GitHub)](https://github.com/lontivero/Open.NAT)
 * Perpetuum.AdminTool
