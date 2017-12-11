@@ -279,4 +279,4 @@ There are 268 tables in the Database.
 
 [Here's a template for the database table info pages.](https://github.com/OpenPerpetuum/OPDB-docs/wiki/template_dbtable)
 
-Edit: Sick of the tables in the wrong order? [Use this](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-sort-content)
+Edit: Sick of the tables in the wrong order? [Use this](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-sort-content). (Requres [TamperMonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en) or any Userscript add-on.)
