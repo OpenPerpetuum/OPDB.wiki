@@ -16,6 +16,10 @@ How does it work?
 
 What does it return?
 
+# See also
+
+* Related page.
+
 # Template for copying
 
     # Description
@@ -35,3 +39,7 @@ What does it return?
     # Returns
     
     What does it return?
+    
+    # See also
+    
+    * Related page.
