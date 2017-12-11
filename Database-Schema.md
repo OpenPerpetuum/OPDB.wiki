@@ -278,3 +278,5 @@ There are 268 tables in the Database.
 |268|[charactersparkteleports](https://github.com/OpenPerpetuum/OPDB-docs/wiki/charactersparkteleports)|???|
 
 [Here's a template for the database table info pages.](https://github.com/OpenPerpetuum/OPDB-docs/wiki/template_dbtable)
+
+Edit: Sick of the tables in the wrong order? [Use this](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-sort-content)
