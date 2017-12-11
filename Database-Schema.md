@@ -9,8 +9,8 @@ There are 268 tables in the Database.
 |#|Name|Description|
 |-|----|-----------|
 |1|[techlineincrement](https://github.com/OpenPerpetuum/OPDB-docs/wiki/techlineincrement)|???|
-|2|[settings](https://github.com/OpenPerpetuum/OPDB-docs/wiki/settings)|???|
-|3|[mininglog](https://github.com/OpenPerpetuum/OPDB-docs/wiki/mininglog)|???|
+|2|[settings](https://github.com/OpenPerpetuum/OPDB-docs/wiki/settings)|General server settings.|
+|3|[mininglog](https://github.com/OpenPerpetuum/OPDB-docs/wiki/mininglog)|A log of all mining operations that has ever happened.|
 |4|[packageitems](https://github.com/OpenPerpetuum/OPDB-docs/wiki/packageitems)|???|
 |5|[steamkeyscomp](https://github.com/OpenPerpetuum/OPDB-docs/wiki/steamkeyscomp)|???|
 |6|[corporationApplication](https://github.com/OpenPerpetuum/OPDB-docs/wiki/corporationApplication)|???|
@@ -67,7 +67,7 @@ There are 268 tables in the Database.
 |57|[hardwareinfo](https://github.com/OpenPerpetuum/OPDB-docs/wiki/hardwareinfo)|???|
 |58|[corporationrolehistory](https://github.com/OpenPerpetuum/OPDB-docs/wiki/corporationrolehistory)|???|
 |59|[techtreeunlockednodes](https://github.com/OpenPerpetuum/OPDB-docs/wiki/techtreeunlockednodes)|???|
-|60|[accounts](https://github.com/OpenPerpetuum/OPDB-docs/wiki/accounts)|???|
+|60|[accounts](https://github.com/OpenPerpetuum/OPDB-docs/wiki/accounts)|A table containing all personal account data.|
 |61|[missionconstants](https://github.com/OpenPerpetuum/OPDB-docs/wiki/missionconstants)|???|
 |62|[runningproductionreserveditem](https://github.com/OpenPerpetuum/OPDB-docs/wiki/runningproductionreserveditem)|???|
 |63|[marketaverageprices](https://github.com/OpenPerpetuum/OPDB-docs/wiki/marketaverageprices)|???|
@@ -213,11 +213,11 @@ There are 268 tables in the Database.
 |203|[missionagents](https://github.com/OpenPerpetuum/OPDB-docs/wiki/missionagents)|???|
 |204|[cw_spark_extension](https://github.com/OpenPerpetuum/OPDB-docs/wiki/cw_spark_extension)|???|
 |205|[cw_major](https://github.com/OpenPerpetuum/OPDB-docs/wiki/cw_major)|???|
-|206|[entities](https://github.com/OpenPerpetuum/OPDB-docs/wiki/entities)|???|
+|206|[entities](https://github.com/OpenPerpetuum/OPDB-docs/wiki/entities)|A list of all items that are in the game, stored anywhere.|
 |207|[cmails](https://github.com/OpenPerpetuum/OPDB-docs/wiki/cmails)|???|
 |208|[marketaveragesbycomponent](https://github.com/OpenPerpetuum/OPDB-docs/wiki/marketaveragesbycomponent)|???|
 |209|[cw_corporation](https://github.com/OpenPerpetuum/OPDB-docs/wiki/cw_corporation)|???|
-|210|[entitydefaults](https://github.com/OpenPerpetuum/OPDB-docs/wiki/entitydefaults)|???|
+|210|[entitydefaults](https://github.com/OpenPerpetuum/OPDB-docs/wiki/entitydefaults)|Definitions of all items in the game.|
 |211|[cw_spark](https://github.com/OpenPerpetuum/OPDB-docs/wiki/cw_spark)|???|
 |212|[definitionconfigunits](https://github.com/OpenPerpetuum/OPDB-docs/wiki/definitionconfigunits)|???|
 |213|[aggregatefields](https://github.com/OpenPerpetuum/OPDB-docs/wiki/aggregatefields)|???|
