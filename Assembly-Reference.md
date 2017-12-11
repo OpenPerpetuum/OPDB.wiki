@@ -6,18 +6,18 @@
 
 ## Server Assemblies
 
-* Autofac
-* Microsoft.Extensions.CommandLineUtils
-* Newtonsoft.Json
-* Open.Nat
+* [Autofac](https://autofac.org/apidoc/html/62C594FF.htm) [(Manual)](http://autofac.readthedocs.io/en/latest/) [(GitHub)](https://github.com/autofac/Autofac)
+* Microsoft.Extensions.CommandLineUtils [(GitHub)](https://github.com/autofac/Autofac)
+* [Newtonsoft.Json](http://www.newtonsoft.com/json/help) [(GitHub)](https://github.com/JamesNK/Newtonsoft.Json)
+* [Open.Nat](https://github.com/lontivero/Open.Nat/wiki) [(GitHub)](https://github.com/lontivero/Open.NAT)
 * Perpetuum.AdminTool
 * Perpetuum.Bootstrapper
 * Perpetuum
 * Perpetuum.ExportedTypes
 * Perpetuum.RequestHandlers
 * Perpetuum.Server
-* System.Collections.Immutable
-* System.Numerics.Vectors
+* [System.Collections.Immutable](https://msdn.microsoft.com/en-us/library/system.collections.immutable(v=vs.111).aspx)
+* [System.Numerics.Vectors](https://msdn.microsoft.com/en-us/library/dn858218(v=vs.111).aspx)
 
 ## Client Assemblies
 
