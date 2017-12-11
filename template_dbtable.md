@@ -14,6 +14,10 @@ This is a description of the table.
 
 Information about said field.
 
+# See Also
+
+* Related page
+
 # Template for copying
 
     # Description
@@ -31,3 +35,7 @@ Information about said field.
     ## column_name
     
     Information about said field.
+    
+    # See Also
+    
+    * Related page
