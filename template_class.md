@@ -13,13 +13,13 @@ This is a description of the namespace, and what it does.
 ## Methods
 
 |Name|Type|Return Type|Arguments|Description|Page|
-|----|----|-----------|----|
+|----|----|-----------|---------|-----------|----|
 |Member Name|Member Type|Return Type|Arguments|Description|Wiki Page Link|
 
 ## Variables
 
 |Name|Type|Date Type|Description|Page|
-|----|----|-----------|----|
+|----|----|---------|-----------|----|
 |Member Name|Member Type|Data Type|Description|Wiki Page Link|
 
 ## Classes
