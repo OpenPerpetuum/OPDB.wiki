@@ -1,8 +1,7 @@
 # Description
 
-A unique identifier for entities. Not much is known about the nature of entities, but based on the data stored, they could be both items stored in a player's inventory or be an item out on the field/in a container.
-
-// todo.
+A global inventory of everything in the game, stored in every bot, container or station.  
+An 'entity' is essentially an inventory 'item', or stack of item.
 
 # Table Structure
 
@@ -19,10 +18,6 @@ A unique identifier for entities. Not much is known about the nature of entities
 |9|String|dynprop|???|||
 
 # Notes
-
-## What's an Entity?
-
-Errr... we don't know.
 
 ## quantity
 
