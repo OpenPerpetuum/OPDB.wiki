@@ -2,6 +2,10 @@
 
 This is a description of the namespace, and what it does.
 
+# Code Sample
+
+Example code.
+
 # Concepts
 
 How does it work?
@@ -25,6 +29,10 @@ What does it return?
     # Description
     
     This is a description of the namespace, and what it does.
+    
+    # Code Sample
+    
+    Example code.
     
     # Concepts
     
