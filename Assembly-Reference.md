@@ -22,3 +22,13 @@
 ## Client Assemblies
 
 It's completely not-.NET -_-
+
+## Template Pages
+
+(To save your time)
+
+* [Namespace Overviews](https://github.com/OpenPerpetuum/OPDB-docs/wiki/template_namespace)
+* [Classes Overviews](https://github.com/OpenPerpetuum/OPDB-docs/wiki/template_class)
+* [Method Overviews](https://github.com/OpenPerpetuum/OPDB-docs/wiki/template_method)
+* [Attribute Overviews](https://github.com/OpenPerpetuum/OPDB-docs/wiki/template_attribute)
+* [Variable Overviews](https://github.com/OpenPerpetuum/OPDB-docs/wiki/template_variable)
