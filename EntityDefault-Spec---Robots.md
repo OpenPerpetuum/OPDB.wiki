@@ -1,3 +1,13 @@
+# How Bots are defined:  
+`dbo.EntityDefaults` 
+Bots are comprised of 4 ID pointers in the `options` genxy field to map to head, chassis, leg, and inventory.
+The options keys on some bots have _legacy values_ the only option keys that matter are shown in the Legatus below.  
+Older bots will have more attributes shown that are not actively being referenced (Confirmed by test).  
+
+Other than Slots, mass and volume, the component stats are defined by the Chassis, Head, Leg and Inventory EntityDefaults.  
+
+
+
 ## Extracted fields to map to bot properties
 Bot:  
 options:  
