@@ -11,16 +11,16 @@
 |3|Number|formula|???|???|???|
 |4|Object|measurementmultiplier|???|FOREIGN|???|
 |5|Object|measurementoffset|???|FOREIGN|???|
-|6|Number|category|???|???|???|
+|6|Number|category|???|???|[aggregatemodifiers.categoryflag](https://github.com/OpenPerpetuum/OPDB/wiki/aggregatemodifiers)|
 |7|Number|digits|???|???|???|
 |8|Boolean|moreisbetter|???|???|???|
 |9|Boolean|useinconfig|???|???|???|
 |10|String|note|???|???|???|
-|11|Nested Table|aggregatevalues|???|???|[aggregatevalues](https://github.com/OpenPerpetuum/OPDB/wiki/aggregatevalues)|
-|12|Nested Table|chassisbonus|???|???|[chassisbonus](https://github.com/OpenPerpetuum/OPDB/wiki/chassisbonus)|
-|13|Nested Table|effectdefaultmodifiers|???|???|[effectdefaultmodifiers](https://github.com/OpenPerpetuum/OPDB/wiki/effectdefaultmodifiers)|
-|14|Nested Table|extensions|???|???|[extensions](https://github.com/OpenPerpetuum/OPDB/wiki/extensions)|
-|15|Nested Table|nstemplates|???|???|[nstemplates](https://github.com/OpenPerpetuum/OPDB/wiki/nstemplates)|
+|11|Object|aggregatevalues|???|???|[aggregatevalues](https://github.com/OpenPerpetuum/OPDB/wiki/aggregatevalues)|
+|12|Object|chassisbonus|???|???|[chassisbonus](https://github.com/OpenPerpetuum/OPDB/wiki/chassisbonus)|
+|13|Object|effectdefaultmodifiers|???|???|[effectdefaultmodifiers](https://github.com/OpenPerpetuum/OPDB/wiki/effectdefaultmodifiers)|
+|14|Object|extensions|???|???|[extensions](https://github.com/OpenPerpetuum/OPDB/wiki/extensions)|
+|15|Object|nstemplates|???|???|[nstemplates](https://github.com/OpenPerpetuum/OPDB/wiki/nstemplates)|
 
 # Notes
 
