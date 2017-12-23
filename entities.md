@@ -28,7 +28,7 @@ Think of it as the stackables in Minecraft. How many Iron Ingots do you have in 
 Could be additional properties about the items stored in a non-serialized format.  
 For example, bots would have fittings, resources would be the rarity, etc.
 
-Its format are dual-fields separated by spaces. In the second/value column, it always begin with a letter defining its data type.
+Its format are dual-fields separated by hashtags (each entry) and equal signs (pairwise). In the second/value column, it always begin with a letter defining its data type.
 
 An example is:
 
