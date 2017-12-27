@@ -28,6 +28,10 @@ Could be referring to a specific artifact definition. After all, artifacts drop 
 
 ??
 
+## chance
+
+The probability of said loot table entry to trigger. It is a number between 1 and 0.
+
 # See Also
 
-* https://github.com/OpenPerpetuum/OPDB/wiki/artifacts
+* [artifacts](https://github.com/OpenPerpetuum/OPDB/wiki/artifacts)
