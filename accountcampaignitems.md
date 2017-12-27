@@ -1,6 +1,6 @@
 # Description
 
-???
+Stores information about item packs that has been redeemed by an account. ???
 
 # Table Structure
 
