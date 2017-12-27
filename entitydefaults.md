@@ -113,13 +113,30 @@ Could be stored as a byte array and the casted directly into a number, or be an 
 
 This is an array of extra attributes, in the format of:
 
-    #<name>=<value>
+    #<name>=<data type><value>
 
 repeated for as many values as needed, for example:
 
     #size=n20#dockRange=n40#spawnRange=n10#radiusTerraformProtection=n120#radiusSurface=n65
 
 May also be using `\n` or line breaks in the definitions.
+
+|Letter|Data Type|Example|
+|------|---------|-------|
+|n|Number (Integer)|12345|
+|f|Number (Float)|0.12345|
+|s|String|Hello World!|
+|c|Color, in (R, G, B, A)|196,128,0,1.0|
+
+### Options Types
+
+|Field|Property|Type|Description|
+|-----|--------|----|-----------|
+|Bots|head|Integer|EntityDefinition ID for the head object.|
+|Bots|chassis|Integer|EntityDefinition ID for the chassis object.|
+|Bots|leg|Integer|EntityDefinition ID for the leg object.|
+|Head/Chassis/Leg|slotFlags|Integer Array|???|
+|Head/Chassis/Leg|height|Float|The height of the the model ???|
 
 ## tiertype
 
