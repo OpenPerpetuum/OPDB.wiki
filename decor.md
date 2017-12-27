@@ -23,6 +23,14 @@ These include the terminals (actual structure, rather than function), mining out
 |14|Number|category|The category ID of the object.||[decorecategories.id](https://github.com/OpenPerpetuum/OPDB/wiki/decorcategories)|
 |15|Boolean|locked|Is the object fixed? ???|||
 
+# Notes
+
+## definition
+
+Refers to an object ID that is stored within the client.
+
+// todo: Find out where this is within the client.
+
 # See Also
 
 * [decorcategories](https://github.com/OpenPerpetuum/OPDB/wiki/decorcategories)
