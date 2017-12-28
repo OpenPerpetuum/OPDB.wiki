@@ -22,8 +22,8 @@ This table contains the definitions of every single item in the game.
 |14|Boolean|purchasable|Is this item purchasable/sellable on the market? ???|||
 |15|Number|tiertype|What category of item does this belong to?|||
 |16|Number|tierlevel|The tech level of the item.
-|17|Object|aggregatevalues|???|||
-|18|Object|beamassignment|???|||
+|17|Object|aggregatevalues|???|FOREIGN|[aggregatevalues](aggregatevalues)|
+|18|Object|beamassignment|???|FOREIGN|[beamassignment](beamassignment)|
 
 // todo the rest.
 
