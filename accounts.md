@@ -75,7 +75,7 @@ This is an object describing the premium packages (or DLCs) that has been purcha
 
 |ID|Type|Name|Description|
 |--|----|----|-----------|
-|1|Number|id|The table row of this database entry. Not sure if it's linked to the `[accountpremiumpackages](https://github.com/OpenPerpetuum/OPDB-docs/wiki/accountpremiumpackages)` table.|
+|1|Number|id|The table row of this database entry. Not sure if it's linked to the `[accountpremiumpackages](accountpremiumpackages)` table.|
 |2|Number|accountid|The account this packaged was purchased for.|
 |3|Number|packageid|The ID of the package that was purchased.|
 |4|DateTime|purchasetime|The timestamp at which the package was purchased.|

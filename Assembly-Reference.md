@@ -27,9 +27,9 @@ It's completely not-.NET -_-
 
 (To save your time)
 
-* [Namespace Overviews](https://github.com/OpenPerpetuum/OPDB-docs/wiki/template_namespace)
-* [Classes Overviews](https://github.com/OpenPerpetuum/OPDB-docs/wiki/template_class)
-* [Method Overviews](https://github.com/OpenPerpetuum/OPDB-docs/wiki/template_method)
-* [Attribute Overviews](https://github.com/OpenPerpetuum/OPDB-docs/wiki/template_attribute)
-* [Variable Overviews](https://github.com/OpenPerpetuum/OPDB-docs/wiki/template_variable)
-* [Enumerator Overviews](https://github.com/OpenPerpetuum/OPDB-docs/wiki/template_enumerator)
+* [Namespace Overviews](template_namespace)
+* [Classes Overviews](template_class)
+* [Method Overviews](template_method)
+* [Attribute Overviews](template_attribute)
+* [Variable Overviews](template_variable)
+* [Enumerator Overviews](template_enumerator)

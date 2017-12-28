@@ -8,8 +8,8 @@ An 'entity' is essentially an inventory 'item', or stack of item.
 |ID|Type|Name|Description|Properties|Links|
 |--|----|----|-----------|----------|-----|
 |1|Number|eid|An unique identifier for this particular entity.|PRIMARY|???|
-|2|Number|defintion|The ID of the type of item.||[entitydefaults.definition](https://github.com/OpenPerpetuum/OPDB-docs/wiki/entitiedefaults)|
-|3|Number|owner|The owner of the entity.||[characters.characterID](https://github.com/OpenPerpetuum/OPDB-docs/wiki/characters) ???|
+|2|Number|defintion|The ID of the type of item.||[entitydefaults.definition](entitiedefaults)|
+|3|Number|owner|The owner of the entity.||[characters.characterID](characters) ???|
 |4|Number|parent|The `eid` (unique identifier) of the item that this item is a child of.||entities.eid|
 |5|???|health|The current health of the entity. ???|FOREIGN||
 |6|String|ename|The custom name for this entity, player-given.|||
