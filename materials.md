@@ -8,7 +8,7 @@ A definition table of all minerals in the game.
 |--|----|----|-----------|----------|-----|
 |1|Number|idx|The index of the current definition; row number.|PRIMARY, UNIQUE||
 |2|String|name|The name of the mineral.|||
-|3|Number|definition|The definition ID of the ore.|[entitydefaults.definition](entitydefaults)|
+|3|Number|definition|The definition ID of the ore.||[entitydefaults.definition](entitydefaults)|
 |4|Number|amount|The amount of mineral that is considered "one unit". ??? Amount of ore per cycle ???||
 |5|Number|extractiontype|The method at which the mineral is extracted using.||
 |6|Boolean|enablereffectrequired|Does this mineral require a specific effect to be minable?||
