@@ -28,7 +28,7 @@ A cycle time of 0 means that ending literally ends immediately.
 
 ## startdelay
 
-A stat delay of 0 means that ending ends immediately.
+A stat delay of 0 means that starting starts immediately.
 
 # See Also
 
