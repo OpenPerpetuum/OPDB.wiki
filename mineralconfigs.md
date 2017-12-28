@@ -14,6 +14,13 @@ This is a description of the table.
 |6|Number|totalamountpernode|Overall, within a lump, how much material is available?|||
 |7|Number|minthreshold|The percentage of the maximum amount that is the minimum threshold of available materials. ???  Despawn threshold ???|FOREIGN||
 
+# Notes
+
+Some definitions:
+
+* A **lump** is an ore field. The thing you hunt using the Directional Scans.
+* A **tile** is a singular square in the world that you click on the ground and mine from.
+
 # See Also
 
 * [materials](material)
