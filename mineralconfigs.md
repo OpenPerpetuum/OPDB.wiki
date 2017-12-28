@@ -19,7 +19,7 @@ This is a description of the table.
 Some definitions:
 
 * A **lump** is an ore field. The thing you hunt using the Directional Scans.
-* A **tile** is a singular square in the world that you click on the ground and mine from.
+* A **tile** is a singular square in the world that you click on the ground and mine from; the thing you lock on and use the Point Scanner to get ore amounts.
 
 # See Also
 
