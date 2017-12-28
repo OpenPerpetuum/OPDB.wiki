@@ -24,6 +24,12 @@ The cycle time is the amount of time that a beam must be alive for. For example,
 
 Realistically, in-game, if you were to turn off before the cycle time, it would continue until the cycle is complete. Think of your Spotify subscription. If you unsubscribed, your subscription would not lapse immediately. It would stay active until the end of its cycle time (which is a calendar month from renewal, and the number of days in that can get a little tricky).
 
+A cycle time of 0 means that ending literally ends immediately.
+
+## startdelay
+
+A stat delay of 0 means that ending ends immediately.
+
 # See Also
 
 * [beamassignment](https://github.com/OpenPerpetuum/OPDB/wiki/beamassignment)
