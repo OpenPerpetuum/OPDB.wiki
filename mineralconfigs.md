@@ -12,8 +12,7 @@ This is a description of the table.
 |4|Number|maxnodes|How many active lumps of this material can be active at once?
 |5|Number|maxtilespernode|What is the maximum amount of tiles in each lump can contain ore?|||
 |6|Number|totalamountpernode|Overall, within a lump, how much material is available?|||
-|7|Number|minthreshold|The percentage of the maximum amount that is the minimum threshold of available materials. ???
- Despawn threshold ???|FOREIGN||
+|7|Number|minthreshold|The percentage of the maximum amount that is the minimum threshold of available materials. ???  Despawn threshold ???|FOREIGN||
 
 # See Also
 
