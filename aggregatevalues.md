@@ -14,10 +14,6 @@ Looks like a cache of some sort for aggregated values.
 
 # Notes
 
-## definition
-
-Seems to be an enumerator.
-
 ## field
 
 Seems to be an enumerator.
