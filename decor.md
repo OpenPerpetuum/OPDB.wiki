@@ -13,14 +13,14 @@ These include the terminals (actual structure, rather than function), mining out
 |4|Number|quaterniony|The y-axis of the Quaternion describing the prop's rotation.|FOREIGN||
 |5|Number|quaternionz|The z-axis of the Quaternion describing the prop's rotation.|FOREIGN||
 |6|Number|quaternionw|The w-axis of the Quaternion describing the prop's rotation.|FOREIGN||
-|7|Number|zoneid|The zone where this prop is located on.||[zones.id](https://github.com/OpenPerpetuum/OPDB/wiki/zones)|
+|7|Number|zoneid|The zone where this prop is located on.||[zones.id](zones)|
 |8|Number|x|The x-axis position of the prop on the map.|||
 |9|Number|y|The y-axis position of the prop on the map.|||
 |10|Number|z|The z-axis position of hte prop on the map.|||
 |11|Number|scale|What it says on the tin. Uniform scaling.|FOREIGN||
 |12|Boolean|changed|???|||
 |13|Number|fadedistance|z-buffer? Draw distance? ???|FOREIGN||
-|14|Number|category|The category ID of the object.||[decorecategories.id](https://github.com/OpenPerpetuum/OPDB/wiki/decorcategories)|
+|14|Number|category|The category ID of the object.||[decorecategories.id](decorcategories)|
 |15|Boolean|locked|Is the object fixed? ???|||
 
 # Notes
@@ -33,4 +33,4 @@ Refers to an object ID that is stored within the client.
 
 # See Also
 
-* [decorcategories](https://github.com/OpenPerpetuum/OPDB/wiki/decorcategories)
+* [decorcategories](decorcategories)

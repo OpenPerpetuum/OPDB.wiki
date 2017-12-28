@@ -32,4 +32,4 @@ Pretty sure it's just:
 
 # See Also
 
-* [Corporations](https://github.com/OpenPerpetuum/OPDB/wiki/corporations)
+* [Corporations](corporations)

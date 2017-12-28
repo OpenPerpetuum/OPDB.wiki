@@ -32,4 +32,4 @@ A stat delay of 0 means that starting starts immediately.
 
 # See Also
 
-* [beamassignment](https://github.com/OpenPerpetuum/OPDB/wiki/beamassignment)
+* [beamassignment](beamassignment)

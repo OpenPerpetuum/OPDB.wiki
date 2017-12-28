@@ -34,4 +34,4 @@ The probability of said loot table entry to trigger. It is a number between 1 an
 
 # See Also
 
-* [artifacts](https://github.com/OpenPerpetuum/OPDB/wiki/artifacts)
+* [artifacts](artifacts)

@@ -6,10 +6,10 @@ This table contains the allegiances of each corporation to alliances.
 
 |ID|Type|Name|Description|Properties|Links|
 |--|----|----|-----------|----------|-----|
-|1|Number|allianceEID|The EID of the alliance the corporation defined in this row belongs to.||[alliances.allianceEID](http://github.com/OpenPerpetuum/OPDB/wiki/alliances)|
-|2|Number|corporationEID|The EID of the corporation this row in describes.|PRIMARY|[corporation.eid](http://github.com/OpenPerpetuum/OPDB/wiki/corporations)
+|1|Number|allianceEID|The EID of the alliance the corporation defined in this row belongs to.||[alliances.allianceEID](alliances)|
+|2|Number|corporationEID|The EID of the corporation this row in describes.|PRIMARY|[corporation.eid](corporations)
 
 # See Also
 
-* [Corporations](http://github.com/OpenPerpetuum/OPDB/wiki/corporations)
-* [Alliances](http://github.com/OpenPerpetuum/OPDB/wiki/alliances)
+* [Corporations](corporations)
+* [Alliances](alliances)

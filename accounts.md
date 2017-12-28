@@ -34,7 +34,7 @@ This table describes all the accounts that have been signed onto the server.
 |26|DateTime|validUntil|???|||
 |27|Boolean|payingcustomer|???|||
 |28|String|campaignid|???|||
-|29|Object|accountpremiumpackages|???||[accountpremiumpackages](https://github.com/OpenPerpetuum/OPDB/wiki/accountpremiumpackages)|
+|29|Object|accountpremiumpackages|???||[accountpremiumpackages](accountpremiumpackages)|
 
 # Notes
 

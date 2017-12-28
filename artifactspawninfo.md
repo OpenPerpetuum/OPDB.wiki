@@ -19,4 +19,4 @@ It's definitely not a percentage because zone IDs don't add up.
 
 # See Also
 
-* [artifactloot](https://github.com/OpenPerpetuum/OPDB/wiki/artifactloot) (Loot Tables)
+* [artifactloot](artifactloot) (Loot Tables)
