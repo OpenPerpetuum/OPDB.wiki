@@ -8,7 +8,7 @@ This is a description of the table.
 |--|----|----|-----------|----------|-----|
 |1|Number|id|The index of the entry in this table; row number.|PRIMARY, UNIQUE||
 |2|Number|zoneid|The Zone ID that this entry is referring to.||[zones.id](https://github.com/OpenPerpetuum/OPDB/wiki/mineralconfigs)|
-|3|Number|materialtype|The Material ID that this entry is referring to.||[materials.id](/material)|
+|3|Number|materialtype|The Material ID that this entry is referring to.||[materials.id](material)|
 |4|Number|maxnodes|How many active lumps of this material can be active at once?
 |5|Number|maxtilespernode|What is the maximum amount of tiles in each lump can contain ore?|||
 |6|Number|totalamountpernode|Overall, within a lump, how much material is available?|||
