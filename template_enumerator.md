@@ -6,6 +6,10 @@ What is it for?
 
 Any remarks?
 
+# Usage
+
+  * Where it is used in, elsewhere.
+
 # Values
 
 |Value|String Name|Description|
@@ -25,6 +29,10 @@ Any remarks?
     # Remarks
     
     Any remarks?
+
+    # Usage
+
+      * Where it is used in, elsewhere?
     
     # Values
     
