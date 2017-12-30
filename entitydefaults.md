@@ -2,6 +2,8 @@
 
 This table contains the definitions of every single item in the game.
 
+An Entity is a 'thing' in the game. It can be an item, a prop, a model, or even a group of objects (ie. a bot; a group of models and items).
+
 # Table Structure
 
 |ID|Type|Name|Description|Properties|Links|
@@ -159,24 +161,3 @@ Should only be 0, 1, 2 or 3.
 |1|Standard/Tier 1|
 |2|Tier 2 ([Epriton](http://perpetuum.wikia.com/wiki/Raw_Materials#Epriton)-based products)|
 |3|Tier 3 ([Colixum](http://perpetuum.wikia.com/wiki/Raw_Materials#Colixum)-based products)|
-
-## aggregatevalues
-
-???
-
-|ID|Type|Name|Description|Attributes|Links|
-|--|----|----|-----------|----------|-----|
-|1|Number|id|???|PRIMARY|???|
-|2|Number|definition|???|???|???|
-|3|Number|field|???|???|???|
-|4|???|value|???|???|???|
-
-## beamassignment
-
-???
-
-|ID|Type|Name|Description|Attributes|Links|
-|--|----|----|-----------|----------|-----|
-|1|Number|id|???|PRIMARY|???|
-|2|Number|definition|???|???|???|
-|3|Number|beam|???|???|???|
