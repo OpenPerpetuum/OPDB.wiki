@@ -7,15 +7,15 @@ An 'entity' is essentially an inventory 'item', or stack of item.
 
 |ID|Type|Name|Description|Properties|Links|
 |--|----|----|-----------|----------|-----|
-|1|Number|eid|An unique identifier for this particular entity.|PRIMARY|???|
+|1|Number|eid|An unique identifier for this particular entity.  Should be generated with dbo.GetRandomEid()|PRIMARY|???|
 |2|Number|defintion|The ID of the type of item.||[entitydefaults.definition](entitiedefaults)|
 |3|Number|owner|The owner of the entity.||[characters.characterID](characters) ???|
 |4|Number|parent|The `eid` (unique identifier) of the item that this item is a child of.||entities.eid|
-|5|???|health|The current health of the entity. ???|FOREIGN||
+|5|Float|health|The current health of the entity/damage|FOREIGN||
 |6|String|ename|The custom name for this entity, player-given.|||
-|7|Number|quantity|How many duplicates of this item exists in this stack/definition?|||
-|8|Boolean|Repackaged|Is the item repackaged for selling?|||
-|9|String|dynprop|Dynamic Prop Data ???|||
+|7|Number|quantity|How many duplicates of this item exists in a stack (if stacked)|||
+|8|Boolean|Repackaged|Is the item repackaged|||
+|9|String|dynprop|GenXY string for dynamic properties.  Examples tint/color, paint-wear, etc.|||
 
 # Notes
 
