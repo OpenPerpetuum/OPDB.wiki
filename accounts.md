@@ -13,7 +13,7 @@ This table describes all the accounts that have been signed onto the server.
 |5|String|lastName|The real family/sur-/last name of the account owner.|||
 |6|DateTime|born|The date of birth of the account owner.|||
 |7|Number|state|The state of the account.|||
-|8|Number|accLevel|???|||
+|8|Number|accLevel|The account's access level to administrative features.|||
 |9|Number|totalMinsOnline|A statistical metric describing the number of minutes this account has spent online; connected to the server.|||
 |10|DateTime|lastLoggedIn|When was the account last logged in?|||
 |11|DateTime|creation|When was the account created?|||
@@ -48,7 +48,15 @@ This field is most likely an enumerator.
 
 ## acclevel
 
-This field is most likely an enumerator.
+This is an enumerator of [Perpetuum.AccessLevel](Perpetuum.AccessLevel).
+
+|ID|Access Level|Description|
+|--|------------|-----------|
+|0|Not defined|???|
+|1|Normal|???|
+|2|Game Master|???|
+|3|Admin|???|
+|4|Owner|???|
 
 ## clientType
 
