@@ -6,7 +6,7 @@ What is it for?
 
 Any remarks?
 
-# Usage
+# References
 
   * Where it is used in, elsewhere.
 
@@ -30,7 +30,7 @@ Any remarks?
     
     Any remarks?
 
-    # Usage
+    # References
 
       * Where it is used in, elsewhere?
     
