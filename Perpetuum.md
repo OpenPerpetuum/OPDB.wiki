@@ -8,8 +8,8 @@ This is a description of the namespace, and what it does.
 
 |Name|Type|Description|Page|
 |----|----|-----------|----|
-|AccessLevelExtensions|Static|???|[Perpetuum.AccessLevelExtensions](Perpetuum.AccessLevelExtensions)
-|AggregateFieldExtensions|Static|???|[Perpetuum.AggregateFieldExtensions](Perpetuum.AggregateFieldExtensions)
+|AccessLevelExtensions|Public, Static|???|[Perpetuum.AccessLevelExtensions](Perpetuum.AccessLevelExtensions)
+|AggregateFieldExtensions|Public, Static|???|[Perpetuum.AggregateFieldExtensions](Perpetuum.AggregateFieldExtensions)
 
 ## Enumerators
 
