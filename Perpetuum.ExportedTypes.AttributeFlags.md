@@ -8,9 +8,13 @@ This enumerator contains the definition of the casted byte array ([entitydefault
 
 This enumerator is stored as a `long` datatype.
 
-# Uses
+# References
 
 Used only in:
 
   * [Perpetuum.ExportedTypes.EntityAttributeFlags.HasFlag()](Perpetuum.ExportedTypes.EntityAttributeFlags.HasFlag())
   * [Perpetuum.ExportedTypes.EntityAttributeFlags.SetFlag()](Perpetuum.ExportedTypes.EntityAttributeFlags.SetFlag())
+
+# Values
+
+I can't be bothered.
