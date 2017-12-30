@@ -37,7 +37,7 @@ There are 268 tables in the Database.
 |27|[artifacts](artifacts)|???|
 |28|[artifactspawninfo](artifactspawninfo)|???|
 |29|[terraformprojects](terraformprojects)|???|
-|30|[bulletins](bulletins)|???|
+|30|[bulletins](bulletins)|A list of all corporation bulletins. Each bulletin's contents can be found in `bulletinentries`|
 |31|[extensionpoints](extensionpoints)|???|
 |32|[mineralnodes](mineralnodes)|???|
 |33|[robotassembler](robotassembler)|???|
@@ -54,7 +54,7 @@ There are 268 tables in the Database.
 |44|[productionlines](productionlines)|???|
 |45|[characterhighscore](characterhighscore)|???|
 |46|[teleportdescriptions](teleportdescriptions)|???|
-|47|[paypal_transactions_history](paypal_transactions_history)|???|
+|47|[paypal_transactions_history](paypal_transactions_history)|Literally what the name implies. (Contains a log of PayPal transactions for players buying ICE or Perpetuum Credits)|
 |48|[effectcategories](effectcategories)|???|
 |49|[terraformprojectregistration](terraformprojectregistration)|???|
 |50|[view_itemresearchlevels](view_itemresearchlevels)|???|
@@ -88,7 +88,7 @@ There are 268 tables in the Database.
 |78|[intrusionsitemessagelog](intrusionsitemessagelog)|???|
 |79|[techtreegroups](techtreegroups)|???|
 |80|[charactermessages](charactermessages)|???|
-|81|[tiertypes](tiertypes)|???|
+|81|[tiertypes](tiertypes)|Enumeration table for the types of tiers.|
 |82|[missionstandingchange](missionstandingchange)|???|
 |83|[marketitems](marketitems)|???|
 |84|[containerlog](containerlog)|???|
@@ -132,7 +132,7 @@ There are 268 tables in the Database.
 |122|[serverinfo](serverinfo)|???|
 |123|[corporationleave](corporationleave)|???|
 |124|[gang](gang)|???|
-|125|[alliancemembers](alliancemembers)|???|
+|125|[alliancemembers](alliancemembers)|A table containing the membership status of corporations in alliances.|
 |126|[zoneuserentities](zoneuserentities)|???|
 |127|[intrusionproductionstack](intrusionproductionstack)|???|
 |128|[npcpresence](npcpresence)|???|
@@ -145,11 +145,11 @@ There are 268 tables in the Database.
 |135|[locktest](locktest)|???|
 |136|[accountcreditqueue](accountcreditqueue)|???|
 |137|[corporationlog](corporationlog)|???|
-|138|[attributeFlags](attributeFlags)|???|
+|138|[attributeFlags](attributeFlags)|A enumeration table of attribute flags.|
 |139|[vendors](vendors)|???|
 |140|[missionrequiredextensions](missionrequiredextensions)|???|
 |141|[accountextensionpenalty](accountextensionpenalty)|???|
-|142|[beams](beams)|???|
+|142|[beams](beams)|A list of all beams in the game.|
 |143|[accountredeemableitems](accountredeemableitems)|???|
 |144|[missionissuer](missionissuer)|???|
 |145|[runningproduction](runningproduction)|???|
@@ -228,10 +228,10 @@ There are 268 tables in the Database.
 |218|[effects](effects)|???|
 |219|[killreports](killreports)|???|
 |220|[definitionconfig](definitionconfig)|???|
-|221|[accountonlinetime](accountonlinetime)|???|
+|221|[accountonlinetime](accountonlinetime)|A log of all accounts' last login/current playtime.|
 |222|[combatlog](combatlog)|???|
 |223|[plantdamagetype](plantdamagetype)|???|
-|224|[aggregatevalues](aggregatevalues)|???|
+|224|[aggregatevalues](aggregatevalues)|A table with cached aggregate values (ie. averages)|
 |225|[intrusionsites](intrusionsites)|???|
 |226|[npckills](npckills)|???|
 |227|[connectedips](connectedips)|???|
@@ -249,7 +249,7 @@ There are 268 tables in the Database.
 |239|[nstemplates](nstemplates)|???|
 |240|[extensions](extensions)|???|
 |241|[corporationmembers](corporationmembers)|???|
-|242|[decor](decor)|???|
+|242|[decor](decor)|A table defining all the decorations currently on the field.|
 |243|[prototypes](prototypes)|???|
 |244|[transportassignmenttimes](transportassignmenttimes)|???|
 |245|[accountpremiumpackages](accountpremiumpackages)|???|
@@ -260,18 +260,18 @@ There are 268 tables in the Database.
 |250|[nspoolmembers](nspoolmembers)|???|
 |251|[charactersettings](charactersettings)|???|
 |252|[newscategories](newscategories)|???|
-|253|[alliances](alliances)|???|
+|253|[alliances](alliances)|A table containing all alliance data.|
 |254|[productionlog](productionlog)|???|
 |255|[nspools](nspools)|???|
 |256|[corporationdocumentconfig](corporationdocumentconfig)|???|
 |257|[characternpcdeath](characternpcdeath)|???|
 |258|[pollanswers](pollanswers)|???|
 |259|[transactiontypes](transactiontypes)|???|
-|260|[beamassignment](beamassignment)|???|
+|260|[beamassignment](beamassignment)|A list of all active beams on the field|
 |261|[nspoolrelation](nspoolrelation)|???|
-|262|[characters](characters)|???|
+|262|[characters](characters)|Contains all common/non-branched character information.|
 |263|[channelmembers](channelmembers)|???|
-|264|[zones](zones)|???|
+|264|[zones](zones)|An enumeration table of the islands in the game.|
 |265|[artifacttypes](artifacttypes)|???|
 |266|[packages](packages)|???|
 |267|[productiondecalibration](productiondecalibration)|???|
