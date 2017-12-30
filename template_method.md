@@ -2,6 +2,10 @@
 
 This is a description of the namespace, and what it does.
 
+# Usage
+
+  * Class.Method(Type Parameter)
+
 # Code Sample
 
 Example code.
@@ -20,6 +24,10 @@ How does it work?
 
 What does it return?
 
+# References
+
+  * Where is it also used, elsewhere?
+
 # See also
 
 * Related page.
@@ -29,6 +37,10 @@ What does it return?
     # Description
     
     This is a description of the namespace, and what it does.
+    
+    # Usage
+    
+      * Class.Method(Type Parameter)
     
     # Code Sample
     
@@ -47,6 +59,10 @@ What does it return?
     # Returns
     
     What does it return?
+    
+    # References
+    
+      * Where is it also used, elsewhere?
     
     # See also
     
