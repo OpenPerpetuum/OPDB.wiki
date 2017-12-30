@@ -17,4 +17,4 @@ Used only in:
 
 # Values
 
-I can't be bothered.
+I can't be bothered. Go lookup the [database entry](entitydefaults).
