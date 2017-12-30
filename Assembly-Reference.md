@@ -12,7 +12,7 @@
 * [Open.Nat](https://github.com/lontivero/Open.Nat/wiki) [(GitHub)](https://github.com/lontivero/Open.NAT)
 * Perpetuum.AdminTool
 * Perpetuum.Bootstrapper
-* Perpetuum
+* [Perpetuum](Perpetuum)
 * Perpetuum.ExportedTypes
 * Perpetuum.RequestHandlers
 * Perpetuum.Server
