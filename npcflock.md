@@ -52,7 +52,13 @@ This is recorded on a per-flock. So, if you take 20 seconds to kill a bot, and o
 
 ## behaviourType
 
-Definitely an enumerator somewhere.
+Defines the attacking behaviour.
+
+|Value|Meaning|
+|-----|-------|
+|0|Passive|
+|1|Neutral (Only attacks if attacked)|
+|2|Aggresive (Seeks out players)|
 
 # See Also
 
