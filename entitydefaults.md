@@ -11,8 +11,8 @@ An Entity is a 'thing' in the game. It can be an item, a prop, a model, or even 
 |1|Number|definition|This the unique ID for this item. It is essentially an enumerator.|PRIMARY, UNIQUE|Original|
 |2|String|definitionName|The unique string ID for this item.|UNIQUE ???||
 |3|Number|quantity|What is the standard market unit for this item?|||
-|4|Number|attributeflags|???|||
-|5|Number|categoryflags|???|||
+|4|Number|attributeflags|Item flags.||[attributeFlags](attributeFlags)|
+|5|Number|categoryflags|???||[categoryFlags](categoryFlags)|
 |6|String|options|A string containing all the extra attributes about an item.|||
 |7|String|note|Internal notes for said item. It's not used in-game. Mostly in Hungarian.|||
 |8|Boolean|enabled|Is the item enabled for use?|||
@@ -35,7 +35,8 @@ An Entity is a 'thing' in the game. It can be an item, a prop, a model, or even 
 
 It is a byte array that is casted straight into a number.  
 
-Information retrieved from [Perpetuum.ExportedTypes.AttributeFlags](Perpetuum.ExportedTypes.AttributeFlags)
+Information retrieved from [Perpetuum.ExportedTypes.AttributeFlags](Perpetuum.ExportedTypes.AttributeFlags).  
+There also appears to be a duplicate in the `[attributeFlags](attributeFlags)` table.
 
 |Digit|Value|Enum Name|Significance|On State|Off State|
 |-----|-----|---------|------------|--------|---------|
