@@ -3,7 +3,7 @@
 This defines all the flocks of NPCs that spawn in the game.
 
 A flock is a set of NPCs that will spawn. For example, at different points, one point at top-most northern point of old Shinjalar, a group of industrial bots will spawn. Then, just right (east) to it (for some reason), Nomquol bots will spawn.  
-Each of these are flocks. If you attack a flock, others of the same flock will come to aid. Other flocks will simply ignore.
+Each of these are flocks. If you attack a flock, others of the same flock will come to aid. Other flocks will simply ignore. There are many flocks per island.
 
 Flocks are also used to define bots that spawn in incursions, as opposed to fixed spawns.
 
@@ -32,6 +32,19 @@ Flocks are also used to define bots that spawn in incursions, as opposed to fixe
 |19|Object|npcpoolpresetvalues|???|FOREIGN|[npcpoolpresetvalues](npcpoolpresetvalues)|
 
 # Notes
+
+## table structure
+
+* `npcflock` defines all the NPC ratting nodes that exist.
+* `npcflockloot` is the drop tables for each flock. They perhaps stack with standard drop tables?
+* `npckills` logs the number of times that a particular flock have been killed, more specifically how many bots killed split by flock.
+* `npcloot` is the drop tables for each NPC, perhaps?
+* `npcpoolpresets` is the spawn pool definitions.
+* `npcpoolpresetvalues` is the pools actual definition; where the "bot X spawned in Y flock using Z preset" values are kept.
+* `npcpresence` is the properties of each flock???
+* `npcrandomflockpool` ???
+* `npcsafespawnpoints` ???
+* `npcspawn` ???
 
 ## respawnseconds
 
