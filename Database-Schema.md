@@ -24,7 +24,7 @@ There are 268 tables in the Database.
 |14|[intrusionsapdeploylog](intrusionsapdeploylog)|???|
 |15|[ownerincome](ownerincome)|???|
 |16|[lootitems](lootitems)|???|
-|17|[npcspawn](npcspawn)|???|
+|17|[npcspawn](npcspawn)|NPC parent collection of npcpresences.  Generally used to assign all npcs to zone.|
 |18|[passablemappoints](passablemappoints)|???|
 |19|[missiontargets](missiontargets)|???|
 |20|[extensioncategories](extensioncategories)|???|
@@ -32,7 +32,7 @@ There are 268 tables in the Database.
 |22|[techlinemember](techlinemember)|???|
 |23|[channelbans](channelbans)|???|
 |24|[extensionpointworklog](extensionpointworklog)|???|
-|25|[minerals](minerals)|???|
+|25|[minerals](minerals)|All raw materials|
 |26|[techline](techline)|???|
 |27|[artifacts](artifacts)|???|
 |28|[artifactspawninfo](artifactspawninfo)|???|
@@ -83,7 +83,7 @@ There are 268 tables in the Database.
 |73|[channels](channels)|???|
 |74|[lotteryitemweights](lotteryitemweights)|???|
 |75|[itemprices](itemprices)|???|
-|76|[mineralconfigs](mineralconfigs)|???|
+|76|[mineralconfigs](mineralconfigs)|Ore field spawn parameters|
 |77|[missionspotinfo](missionspotinfo)|???|
 |78|[intrusionsitemessagelog](intrusionsitemessagelog)|???|
 |79|[techtreegroups](techtreegroups)|???|
@@ -100,12 +100,12 @@ There are 268 tables in the Database.
 |90|[siegeitems](siegeitems)|???|
 |91|[vendorpresetvalues](vendorpresetvalues)|???|
 |92|[techtreepointtypes](techtreepointtypes)|???|
-|93|[news](news)|???|
+|93|[news](news)|Announcements/news|
 |94|[components](components)|???|
 |95|[accountextensionspent](accountextensionspent)|???|
 |96|[npccontaineritems](npccontaineritems)|???|
 |97|[bulletinentries](bulletinentries)|???|
-|98|[plantrules](plantrules)|???|
+|98|[plantrules](plantrules)|Associates plantrules.txt to zones|
 |99|[countries](countries)|???|
 |100|[npcrandomflockpool](npcrandomflockpool)|???|
 |101|[missionlog](missionlog)|???|
@@ -114,16 +114,16 @@ There are 268 tables in the Database.
 |104|[slotFlags](slotFlags)|???|
 |105|[missionbonus](missionbonus)|???|
 |106|[decorcategories](decorcategories)|???|
-|107|[itemshoppresets](itemshoppresets)|???|
+|107|[itemshoppresets](itemshoppresets)|Syndicate Shop 'templates'|
 |108|[npcsafespawnpoints](npcsafespawnpoints)|???|
 |109|[accountcampaignitems](accountcampaignitems)|???|
 |110|[gameglobals](gameglobals)|???|
-|111|[calibrationdefaults](calibrationdefaults)|???|
+|111|[calibrationdefaults](calibrationdefaults)|Base CT defintions|
 |112|[corporationtransactions](corporationtransactions)|???|
 |113|[hostconfig](hostconfig)|???|
 |114|[extensionsubscription](extensionsubscription)|???|
 |115|[itemshoplocations](itemshoplocations)|???|
-|116|[npcflock](npcflock)|???|
+|116|[npcflock](npcflock)|A collection of 1 type of npc|
 |117|[missions](missions)|???|
 |118|[campaigns](campaigns)|???|
 |119|[traceips](traceips)|???|
@@ -135,7 +135,7 @@ There are 268 tables in the Database.
 |125|[alliancemembers](alliancemembers)|A table containing the membership status of corporations in alliances.|
 |126|[zoneuserentities](zoneuserentities)|???|
 |127|[intrusionproductionstack](intrusionproductionstack)|???|
-|128|[npcpresence](npcpresence)|???|
+|128|[npcpresence](npcpresence)|A collection of npcflocks|
 |129|[campaigngoodiepacks](campaigngoodiepacks)|???|
 |130|[savedeffects](savedeffects)|???|
 |131|[missionenterpoints](missionenterpoints)|???|
@@ -146,7 +146,7 @@ There are 268 tables in the Database.
 |136|[accountcreditqueue](accountcreditqueue)|???|
 |137|[corporationlog](corporationlog)|???|
 |138|[attributeFlags](attributeFlags)|A enumeration table of attribute flags.|
-|139|[vendors](vendors)|???|
+|139|[vendors](vendors)|Markets|
 |140|[missionrequiredextensions](missionrequiredextensions)|???|
 |141|[accountextensionpenalty](accountextensionpenalty)|???|
 |142|[beams](beams)|A list of all beams in the game.|
@@ -163,14 +163,14 @@ There are 268 tables in the Database.
 |153|[icetracker](icetracker)|???|
 |154|[robotfittingpresets](robotfittingpresets)|???|
 |155|[giftloots](giftloots)|???|
-|156|[itemshop](itemshop)|???|
+|156|[itemshop](itemshop)|Syndicate shops|
 |157|[corporationnamehistory](corporationnamehistory)|???|
 |158|[missionrewards](missionrewards)|???|
 |159|[sparkextensions](sparkextensions)|???|
 |160|[categoryFlags](categoryFlags)|???|
 |161|[randomView](randomView)|???|
 |162|[votes](votes)|???|
-|163|[robottemplates](robottemplates)|???|
+|163|[robottemplates](robottemplates)|NPC fitting defintions|
 |164|[intrusionsaps](intrusionsaps)|???|
 |165|[intrusionloot](intrusionloot)|???|
 |166|[corporationdocumentregistration](corporationdocumentregistration)|???|
@@ -186,7 +186,7 @@ There are 268 tables in the Database.
 |176|[effectdefaultmodifiers](effectdefaultmodifiers)|???|
 |177|[characterextensions](characterextensions)|???|
 |178|[missiontypes](missiontypes)|???|
-|179|[robottemplaterelation](robottemplaterelation)|???|
+|179|[robottemplaterelation](robottemplaterelation)|Association of NPC entitydefault and NPC robottemplate|
 |180|[characternickhistory](characternickhistory)|???|
 |181|[intrusionsitestabilitythreshold](intrusionsitestabilitythreshold)|???|
 |182|[cw_corporation_extension](cw_corporation_extension)|???|
@@ -196,7 +196,7 @@ There are 268 tables in the Database.
 |186|[cw_school_extension](cw_school_extension)|???|
 |187|[mineralscan](mineralscan)|???|
 |188|[chassisbonus](chassisbonus)|???|
-|189|[aggregatemodifiers](aggregatemodifiers)|???|
+|189|[aggregatemodifiers](aggregatemodifiers)|Scaling and offset parameters for AggregateValues|
 |190|[missionrequiredmissions](missionrequiredmissions)|???|
 |191|[charactersocial](charactersocial)|???|
 |192|[missiontargetslog](missiontargetslog)|???|
@@ -213,14 +213,14 @@ There are 268 tables in the Database.
 |203|[missionagents](missionagents)|???|
 |204|[cw_spark_extension](cw_spark_extension)|???|
 |205|[cw_major](cw_major)|???|
-|206|[entities](entities)|A list of all items that are in the game, stored anywhere.|
+|206|[entities](entities)|A list of all Entities that are in the game, stored anywhere.|
 |207|[cmails](cmails)|???|
 |208|[marketaveragesbycomponent](marketaveragesbycomponent)|???|
 |209|[cw_corporation](cw_corporation)|???|
-|210|[entitydefaults](entitydefaults)|Definitions of all items in the game.|
+|210|[entitydefaults](entitydefaults)|Definitions of all Entities in the game.|
 |211|[cw_spark](cw_spark)|???|
 |212|[definitionconfigunits](definitionconfigunits)|???|
-|213|[aggregatefields](aggregatefields)|???|
+|213|[aggregatefields](aggregatefields)|Property attribute of an AggregateValue|
 |214|[reimbursementlog](reimbursementlog)|???|
 |215|[cw_major_extension](cw_major_extension)|???|
 |216|[characterkillreports](characterkillreports)|???|
@@ -231,7 +231,7 @@ There are 268 tables in the Database.
 |221|[accountonlinetime](accountonlinetime)|A log of all accounts' last login/current playtime.|
 |222|[combatlog](combatlog)|???|
 |223|[plantdamagetype](plantdamagetype)|???|
-|224|[aggregatevalues](aggregatevalues)|A table with cached aggregate values (ie. averages)|
+|224|[aggregatevalues](aggregatevalues)|Value of parameters of some Entitydefault|
 |225|[intrusionsites](intrusionsites)|???|
 |226|[npckills](npckills)|???|
 |227|[connectedips](connectedips)|???|
@@ -260,7 +260,7 @@ There are 268 tables in the Database.
 |250|[nspoolmembers](nspoolmembers)|???|
 |251|[charactersettings](charactersettings)|???|
 |252|[newscategories](newscategories)|???|
-|253|[alliances](alliances)|A table containing all alliance data.|
+|253|[alliances](alliances)|Megacorps|
 |254|[productionlog](productionlog)|???|
 |255|[nspools](nspools)|???|
 |256|[corporationdocumentconfig](corporationdocumentconfig)|???|
