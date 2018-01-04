@@ -13,9 +13,9 @@ Flocks are also used to define bots that spawn in incursions, as opposed to fixe
 |--|----|----|-----------|----------|-----|
 |1|Number|id|Index number of the entry.|PRIMARY, UNIQUE||
 |2|String|name|A human-readable name for the spawn.|||
-|3|Number|presenceid|???|||
-|4|Number|flockmembercount|???|||
-|5|Number|definition|???|||
+|3|Number|presenceid|id of [npc presence](https://github.com/OpenPerpetuum/OPDB/wiki/npcpresence)to which this belongs. ||[npcpresence](https://github.com/OpenPerpetuum/OPDB/wiki/npcpresence)|
+|4|Number|flockmembercount|number of this npc|||
+|5|Number|definition|the npc definition, an entitydefault||[EntityDefaults](https://github.com/OpenPerpetuum/OPDB/wiki/entitydefaults)|
 |6|Number|spawnOriginX|The x co-ordinate of the center point of the zone that the flock spawns in.|||
 |7|Number|spawnOriginY|The y co-ordinate of the center point of the zone that the flock spawns in.|||
 |8|Number|spawnrangeMin|???|||
@@ -28,7 +28,7 @@ Flocks are also used to define bots that spawn in incursions, as opposed to fixe
 |15|Boolean|enabled|Does this flock spawn?|||
 |16|Boolean|iscallforhelp|Will the other members of the flock attack if a member is attacked? ???|||
 |17|Number|behaviourType|The flock behaviour that this flock uses.|||
-|18|Object|npcflockloot|???|FOREIGN|[npcflockloot](npcflockloot)|
+|18|Object|npcflockloot|???old mission item drops from static spawn|FOREIGN|[npcflockloot](npcflockloot)|
 |19|Object|npcpoolpresetvalues|???|FOREIGN|[npcpoolpresetvalues](npcpoolpresetvalues)|
 
 # Notes
@@ -36,15 +36,15 @@ Flocks are also used to define bots that spawn in incursions, as opposed to fixe
 ## table structure
 
 * `npcflock` defines all the NPC ratting nodes that exist.
-* `npcflockloot` is the drop tables for each flock. They perhaps stack with standard drop tables?
+* `npcflockloot` is the drop tables for each flock. Typically for old mission items.
 * `npckills` logs the number of times that a particular flock have been killed, more specifically how many bots killed split by flock.
-* `npcloot` is the drop tables for each NPC, perhaps?
+* `npcloot` is the drop tables for each NPC.
 * `npcpoolpresets` is the spawn pool definitions.
 * `npcpoolpresetvalues` is the pools actual definition; where the "bot X spawned in Y flock using Z preset" values are kept.
-* `npcpresence` is the properties of each flock???
+* `npcpresence` is the parent collection of 0-n flocks
 * `npcrandomflockpool` ???
 * `npcsafespawnpoints` ???
-* `npcspawn` ???
+* `npcspawn` is the parent collection of 0-n presences
 
 ## respawnseconds
 
