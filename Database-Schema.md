@@ -196,7 +196,7 @@ There are 268 tables in the Database.
 |186|[cw_school_extension](cw_school_extension)|???|
 |187|[mineralscan](mineralscan)|???|
 |188|[chassisbonus](chassisbonus)|???|
-|189|[aggregatemodifiers](aggregatemodifiers)|Scaling and offset parameters for AggregateValues|
+|189|[aggregatemodifiers](aggregatemodifiers)|Aggregatefield's that modify other aggFields (extension effects, etc.)|
 |190|[missionrequiredmissions](missionrequiredmissions)|???|
 |191|[charactersocial](charactersocial)|???|
 |192|[missiontargetslog](missiontargetslog)|???|
