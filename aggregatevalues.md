@@ -1,7 +1,6 @@
 # Description
 
-???  
-Looks like a cache of some sort for aggregated values.
+Value of some property (aggregatefield) that is a parameter on that entity default definition.
 
 # Table Structure
 
@@ -9,7 +8,7 @@ Looks like a cache of some sort for aggregated values.
 |--|----|----|-----------|----------|-----|
 |1|Number|id|The index of the row in this table.|PRIMARY||
 |2|Number|definition|The item definition this entry describes.||[entitydefaults.definition](entitydefaults)|
-|3|Number|field|???|???|???|
+|3|Number|field|the property that this value modifies on the entity def|???|[aggreatefield](aggregatefield)|
 |4|Object/Number|The aggregated (ie. averaged) value of said field.|FOREIGN|???|
 
 # Notes
