@@ -7,7 +7,7 @@ Used with AggregateFields and values
 |ID|Type|Name|Description|Properties|Links|
 |--|----|----|-----------|----------|-----|
 |1|Number|categoryflag|The ID of the category|???|???|
-|2|Number|basefield|id of AggregateField|???|(AggregateField)[AggregateField]|
+|2|Number|basefield|id of AggregateField|???|[aggregatefield](aggregatefield)|
 |3|Number|modifierfield|id of AggregateField|???|???|
 
 # Notes
